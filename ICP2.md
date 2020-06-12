@@ -1,0 +1,1 @@
+## Write a program, which reads weights (lbs.) of Nstudents into a list and convert these weights to kilograms in a separate list using:1) Loops and2) List comprehensionsN: No of students (Read input from user)
