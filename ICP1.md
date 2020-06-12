@@ -6,3 +6,4 @@
 ## Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
 ![](https://user-images.githubusercontent.com/66789332/84527562-c00dd480-aca3-11ea-840b-192bde999d4f.png)
 ## Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex.
+![](https://user-images.githubusercontent.com/66789332/84527563-c0a66b00-aca3-11ea-91d7-a6194fe2e67d.png)
