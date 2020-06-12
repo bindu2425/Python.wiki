@@ -4,3 +4,4 @@
 ### 2. In Python2, xrange() function is used to create iterable objects whereas Python3 is replaced by range() function.
 ### 3. In Python2, print function is treated more as a statement whereas in Python3 it is treated as a function.
 ## Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
+![](https://user-images.githubusercontent.com/66789332/84527562-c00dd480-aca3-11ea-840b-192bde999d4f.png)
