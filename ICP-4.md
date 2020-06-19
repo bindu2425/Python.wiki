@@ -11,3 +11,5 @@ Use the samedataset aboveUse train_test_splitto create training and testing part
 Evaluate the model on testing partusing score and classification_report(y_true, y_pred)
 ![](https://user-images.githubusercontent.com/66789332/85092287-ff11bd80-b1ae-11ea-8d43-51a55f1ec25d.png)
 ![](https://user-images.githubusercontent.com/66789332/85092288-ff11bd80-b1ae-11ea-88a2-694db9269f48.png)
+## Which algorithm you got better accuracy? Can you justify why?
+For SVM I got better accuracy
