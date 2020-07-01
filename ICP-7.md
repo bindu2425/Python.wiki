@@ -1,5 +1,5 @@
 ## 1. Change the classifier in the given code to
-* SVMand see how accuracy changes
+* SVM and see how accuracy changes
 * change the tfidfvectorizer to use bigram and see how the accuracy changes
     TfidfVectorizer(ngram_range=(1,2))
 * Setargument stop_words='english'and see how accuracy changes
